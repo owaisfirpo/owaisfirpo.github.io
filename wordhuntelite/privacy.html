@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Word Hunt Elite - Privacy Policy</title>
-<meta name="description" content="Privacy policy of the Android game Word Hunt Elite by Owais Studios.">
+<meta name="description" content="Privacy policy of the Android game Word Hunt Elite by Owais Studios (version 2.1.0 and later).">
 <style>
   :root { --bg: #f5f8fc; --fg: #192634; --muted: #556576; --accent: #2D6CE0; --card: #ffffff; --line: #dbe4ef; }
   @media (prefers-color-scheme: dark) {
@@ -27,15 +27,16 @@
 <body>
 <main>
   <h1>Privacy Policy - Word Hunt Elite</h1>
-  <p class="meta">Developer: Owais Studios &middot; App: Word Hunt Elite (Android, package <code>com.owaisstudios.wordhuntelite</code>) &middot; Effective date: 3 October 2026 (version 1.0.0 and later) &middot; Website: <a href="https://owaisfirpo.github.io">owaisfirpo.github.io</a></p>
+  <p class="meta">Developer: Owais Studios &middot; App: Word Hunt Elite (Android, package <code>com.owaisstudios.wordhuntelite</code>) &middot; Effective date: 6 December 2026 (version 2.1.0 and later) &middot; Website: <a href="https://owaisfirpo.github.io">owaisfirpo.github.io</a></p>
 
   <div class="summary">
     <strong>In short:</strong>
     <ul>
-      <li>Word Hunt Elite works <strong>fully offline</strong>. This version does not use the internet at all.</li>
-      <li>Owais Studios <strong>does not collect any personal data</strong>. The game sends nothing to us or to anyone else.</li>
-      <li>There are <strong>no ads, no in-app purchases, no account or sign-in, no analytics and no crash reporting</strong> in this version.</li>
-      <li>Your progress is saved <strong>on your own device</strong> (and, if you use Android backup, in your own Google account backup).</li>
+      <li>The game works offline. Your progress is saved <strong>on your own device</strong>.</li>
+      <li>The game shows ads from <strong>Google AdMob</strong>: optional reward videos you choose to watch, and a short full-screen ad between some Journey levels (never in your first session, never during Daily, Weekly, Free Play or Relax, and never for Supporter Pack owners). Google collects device and ad data to show them, with your consent where the law requires it. See section 5.</li>
+      <li><strong>Invite friends</strong> uses a small server of ours that stores only an anonymous install number and an invite code, so we can count how many friends joined with your code. No name, e-mail, phone number or contacts. See section 4.</li>
+      <li><strong>Optional in-app purchases</strong> (coin packs and the Supporter Pack) are handled by Google Play. We never see your payment details. See section 6.</li>
+      <li>There is <strong>no account or sign-in</strong>. Owais Studios runs no analytics of its own and does not sell your data.</li>
     </ul>
   </div>
 
@@ -45,50 +46,82 @@
   <h2>2. Information stored on your device</h2>
   <p>To remember your progress, the game saves a small file in its private app storage on your phone:</p>
   <ul>
-    <li><strong>Your progress</strong>: missions completed, stars, best scores and times, coins, Hint Tickets, XP and level, and play statistics such as the number of words found.</li>
-    <li><strong>A mission in progress</strong>, so you can continue where you left off if the game closes.</li>
-    <li><strong>Your settings</strong>, such as music and sound volume and vibration, and which tips you have already seen.</li>
-    <li><strong>The time the game was last used</strong>, as a basic check against changes to the phone's clock.</li>
+    <li><strong>Your progress</strong>: levels cleared, stars, coins, Hint Tickets, XP and Hunter rank, Daily puzzle and Weekly mix results, your day streak, achievements, the board styles you bought, and play statistics such as the number of words found.</li>
+    <li><strong>A level in progress</strong>, so you can continue where you left off if the game closes.</li>
+    <li><strong>Your settings</strong>, such as music, ambience and sound volume, vibration, reading comfort and which tips you have already seen.</li>
+    <li><strong>Times the game was used</strong>, as a basic check against changes to the phone's clock (so a reward is never paid twice).</li>
+    <li><strong>Your anonymous install number and invite code</strong> (see section 4).</li>
+    <li><strong>Your purchases</strong>: which items you bought and the purchase token that Google Play gives the game, so that each purchase is delivered exactly once and the Supporter Pack can be restored (see section 6).</li>
+    <li><strong>Your reminder choice</strong> and the time of the next daily reminder, if you turned reminders on (see section 7).</li>
     <li><strong>Backup copies of this file</strong>, so that a power cut or a crash does not lose your progress.</li>
   </ul>
-  <p>We cannot see these files and they are never sent to us. They are removed when you uninstall the game or clear its storage in your phone's settings.</p>
-  <p><strong>Android backup:</strong> if backup is turned on in your phone's settings, Android may copy the save file to your own Google account backup so that your progress can come back on a new phone. This is a feature of Android and your Google account; Owais Studios cannot access these backups. You can turn backup off in your phone's settings.</p>
+  <p>These files are removed when you uninstall the game or clear its storage in your phone's settings.</p>
+  <p><strong>Android backup:</strong> if backup is turned on in your phone's settings, Android may copy the save file to your own Google account backup so that your progress can come back on a new phone. Owais Studios cannot access these backups. You can turn backup off in your phone's settings.</p>
 
-  <h2>3. Internet and data sharing</h2>
-  <p>This version of Word Hunt Elite does not request the internet permission and does not contain any advertising, analytics, sign-in or online service. Nothing about you or your play is sent off your device by the game, and nothing is shared with or sold to anyone.</p>
+  <h2>3. Internet use</h2>
+  <p>The game uses the internet only for: (a) ads and Google's consent form (Google AdMob, section 5), (b) the friend count of Invite friends (section 4), and (c) purchases through Google Play (section 6). Every other part of the game works offline.</p>
 
-  <h2>4. Permissions</h2>
+  <h2>4. Invite friends</h2>
+  <p>When the game first runs it makes a random install number (not linked to your device, your Google account or you) and a personal 8-letter invite code. To count friends, the game sends to a small Google Apps Script web app run by Owais Studios:</p>
   <ul>
-    <li><strong>Vibration</strong> (VIBRATE): a short, light vibration when you select letters. You can switch it off in the game.</li>
+    <li>your random install number and your invite code;</li>
+    <li>if you type a friend's code: that code;</li>
+    <li>once, when an invited player finishes level 3: a note that this install finished level 3.</li>
   </ul>
-  <p>The game does not ask for your location, contacts, photos, files, camera, microphone or any other personal information.</p>
+  <p>The server answers with the number of friends who joined with your code. It stores only install numbers, invite codes and the dates of these events, in a Google spreadsheet owned by Owais Studios (Google acts as our service provider). Nothing personal is sent: no name, e-mail, phone number, contacts or device identifier. When you share your code, you choose the app (for example WhatsApp) and what you send; the game only prepares the text.</p>
+  <p>To have your install number and invite code removed from the server, e-mail us your invite code (section 12).</p>
 
-  <h2>5. Ads and purchases</h2>
-  <p>This version has no ads and no real-money purchases. Coins and Hint Tickets are earned only by playing.</p>
-
-  <h2>6. Links</h2>
-  <p>If the game shows a link (for example to this privacy policy), tapping it opens your phone's browser or the matching app. The game itself sends nothing; those apps and websites follow their own privacy policies.</p>
-
-  <h2>7. Children</h2>
-  <p>Word Hunt Elite is intended for players aged 13 and over and is not directed at children under 13. Its words and stories are family friendly (no violence, no bad language). The game does not collect personal information from anyone, including children.</p>
-
-  <h2>8. Your choices</h2>
+  <h2>5. Advertising (Google AdMob)</h2>
   <ul>
+    <li><strong>Rewarded videos</strong> play only when you tap a button that offers a reward.</li>
+    <li><strong>Full-screen ads between levels</strong> appear only after you tap Next between Journey levels: never in your first session, never before level 8, at most once every 4 levels and 5 minutes, never right after a reward video or a purchase, never during Daily, Weekly, Free Play or Relax, and never for Supporter Pack owners. There are no banner ads.</li>
+    <li>Ads are limited to general-audience content (maximum ad content rating PG) and ad requests are marked as not child-directed.</li>
+    <li>To show and measure ads, the Google Mobile Ads SDK may collect: the Advertising ID or app set ID, the IP address (used for coarse location), device and app information, ad interactions, and SDK crash and performance diagnostics. This data is sent encrypted. Google acts as an independent controller of it.</li>
+    <li>In the EEA, the UK and Switzerland, Google's consent form asks for your choice first, and you can change it any time under Settings &gt; Ad privacy (shown where it is required).</li>
+    <li>You can reset or delete your Advertising ID, or opt out of personalised ads, in your phone's settings.</li>
+    <li>More: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>, <a href="https://support.google.com/admob/answer/6128543">AdMob and your data</a>.</li>
+  </ul>
+  <h2>6. In-app purchases (Google Play Billing)</h2>
+  <ul>
+    <li>You can buy coin packs and a one-time Supporter Pack. Buying is always optional; the whole game can be played without paying.</li>
+    <li>Payments are made through Google Play Billing. Google handles your payment details under the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>. Owais Studios never receives your card or bank details, your name or your e-mail address.</li>
+    <li>The game receives from Google Play only what it needs to deliver your purchase: the product, the order state and a purchase token. It keeps this on your phone (section 2). Owais Studios runs no purchase server.</li>
+    <li>Prices are shown by Google Play in your own currency. Refunds follow Google Play's refund policy.</li>
+  </ul>
+
+  <h2>7. Permissions and reminders</h2>
+  <ul>
+    <li><strong>Internet and network state</strong>: ads, Google's consent form, purchases and the Invite friends count only.</li>
+    <li><strong>Advertising ID</strong> (added by the Google Mobile Ads SDK): lets the ad SDK read the Android Advertising ID.</li>
+    <li><strong>Google Play billing</strong>: lets the game offer purchases through Google Play.</li>
+    <li><strong>Notifications</strong> (Android 13 and newer): asked only after you tap "Yes" on the game's own reminder card. The game then shows one gentle daily reminder made on your phone. Reminders contain no ads and no offers, and no data is sent anywhere to make them. You can turn them off in the game or in your phone's settings.</li>
+    <li><strong>Run at start-up</strong>: lets the reminder come back after your phone restarts.</li>
+    <li><strong>Vibration</strong>: a short, light vibration when you select letters. You can switch it off in the game.</li>
+  </ul>
+  <p>The game does not ask for your location, contacts, photos, files, camera or microphone.</p>
+
+  <h2>8. Links and sharing</h2>
+  <p>If you tap Share or Challenge a friend, Android's share sheet opens with a short text and the game's Google Play link; the app you pick follows its own privacy policy. Links (for example to this page) open in your browser.</p>
+
+  <h2>9. Children</h2>
+  <p>Word Hunt Elite is intended for players aged 13 and over and is not directed at children under 13. Its words are family friendly. The game does not knowingly collect personal information from children.</p>
+
+  <h2>10. Your choices</h2>
+  <ul>
+    <li><strong>Purchases:</strong> optional; your Google Play account shows your order history, and Google Play handles refunds.</li>
+    <li><strong>Reminders:</strong> turn them off in the game's Settings or in your phone's notification settings.</li>
     <li><strong>Delete your game data:</strong> clear the game's storage in your phone's settings, or uninstall the game.</li>
-    <li><strong>Android backup:</strong> turn it off in your phone's settings if you do not want your progress backed up.</li>
-    <li><strong>Vibration, music and sound:</strong> change them in the game.</li>
+    <li><strong>Ads:</strong> change your consent in Settings &gt; Ad privacy (where shown); reset or delete your Advertising ID in your phone's settings.</li>
+    <li><strong>Invite friends:</strong> it is optional; e-mail us your code to remove it from the server.</li>
   </ul>
 
-  <h2>9. Security</h2>
-  <p>Your save file stays in the game's private storage and is protected by the normal security of your Android device.</p>
+  <h2>11. Security and changes</h2>
+  <p>The game's internet traffic (Google AdMob, Google's consent form, Google Play Billing and the invite server) uses encrypted HTTPS connections. If a later version handles data differently, we will update this page and the Google Play Data safety section and change the effective date above.</p>
 
-  <h2>10. Future versions and changes to this policy</h2>
-  <p>Later versions may add optional features that use the internet, such as Google Play Games sign-in for leaderboards and achievements, or optional reward videos from Google AdMob that you choose to watch. Before any version that handles data differently is released, we will update this page and the Google Play Data safety section, and change the effective date above. The newest version of this policy will always be available at this address.</p>
+  <h2>12. Contact</h2>
+  <p>Questions about this policy: Owais Studios, <strong>owais.ahmed171986@gmail.com</strong></p>
 
-  <h2>11. Contact</h2>
-  <p>If you have any questions about this privacy policy, please contact Owais Studios at: <strong>owais.ahmed171986@gmail.com</strong></p>
-
-  <footer>&copy; 2026 Owais Studios. Word Hunt Elite &mdash; Privacy Policy.</footer>
+  <footer>&copy; 2026 Owais Studios. Word Hunt Elite &mdash; Privacy Policy (2.1.0).</footer>
 </main>
 </body>
 </html>
