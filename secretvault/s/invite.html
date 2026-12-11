@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Secret Vault: A friend invited you!</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Secret Vault: A friend invited you!">
+<meta property="og:description" content="Free puzzle adventure. Tap to get it on Google Play.">
+<meta property="og:image" content="https://owaisfirpo.github.io/secretvault/s/invite.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>body{margin:0;background:#17261f;color:#f6f1e6;font-family:system-ui,sans-serif;text-align:center;padding:24px}img{max-width:100%;height:auto;border-radius:12px}a{display:inline-block;margin-top:16px;padding:16px 28px;background:#345c48;color:#fff;border-radius:40px;text-decoration:none;font-size:20px}b{font-size:30px;letter-spacing:2px}</style>
+</head>
+<body>
+<img src="https://owaisfirpo.github.io/secretvault/s/invite.jpg" alt="The Secret Vault: A friend invited you!" width="1200" height="630">
+<p>Free puzzle adventure. Tap to get it on Google Play.</p>
+<p id="code" hidden>Your friend's invite code: <b></b><br>Enter it in the game on the Invite friends screen.</p>
+<a id="go" href="https://play.google.com/store/apps/details?id=com.owaisstudios.secretvault">Get it on Google Play</a>
+<script>
+var play="https://play.google.com/store/apps/details?id=com.owaisstudios.secretvault";
+var c=(new URLSearchParams(location.search).get("c")||"").toUpperCase();
+if(/^VLT-[0-9A-Z]{4,10}$/.test(c)){play+="&referrer="+encodeURIComponent("invite-"+c);var p=document.getElementById("code");p.querySelector("b").textContent=c;p.hidden=false;document.getElementById("go").href=play;setTimeout(function(){location.replace(play)},6000);}
+else{location.replace(play);}
+</script>
+</body>
+</html>
