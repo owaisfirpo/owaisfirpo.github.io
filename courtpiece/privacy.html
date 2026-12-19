@@ -16,7 +16,7 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 </head>
 <body>
 <h1>Privacy Policy - Court Piece: Double Deck</h1>
-<p>Developer: Owais Studios. App: Court Piece: Double Deck (Android, package <code>com.owaisstudios.courtpiece</code>). Effective date: 19 December 2026. Last updated: 19 December 2026.</p>
+<p>Developer: Owais Studios. App: Court Piece: Double Deck (Android, package <code>com.owaisstudios.courtpiece</code>). Effective date: 19 December 2026. Last updated: 20 December 2026.</p>
 
 <div class="summary">
 <p><strong>In short:</strong></p>
@@ -24,10 +24,10 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <li>Playing against the computer works <strong>fully offline</strong>. Nothing about you leaves your phone.</li>
 <li><strong>Online play is optional</strong> and only for players aged <strong>13 and over</strong>. It uses Google Firebase to run the tables and Agora for voice and video.</li>
 <li>Online you choose a <strong>table name</strong>, a picture from the game and your <strong>age group</strong>. We never ask for your real name, email address, phone number or contacts. Sign-in is anonymous.</li>
-<li>Table data (seats, cards, moves and chat) is <strong>deleted when the table closes</strong>, or automatically within about 6 hours if a phone loses its connection.</li>
+<li>Table data (seats, cards, moves and chat) is <strong>deleted when the table closes</strong>. Tables left behind, for example when a phone loses its connection, are deleted automatically after 6 hours, as soon as any player goes online.</li>
 <li><strong>Voice and video stay off until you turn them on.</strong> They go live to the players at your table and are <strong>never recorded</strong> by us.</li>
 <li>Leaderboards are optional and use <strong>Google Play Games</strong> if you sign in.</li>
-<li><strong>No ads, no analytics or tracking, no in-app purchases and no location.</strong> We never sell your data.</li>
+<li><strong>No ads, no tracking, no in-app purchases and no location.</strong> We add no analytics of our own and never sell your data.</li>
 </ul>
 </div>
 
@@ -40,7 +40,7 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <li>your settings (sound, music, vibration and the table rules you chose);</li>
 <li>your statistics (matches and deals played and won, Kots, Bavneys and winning streaks);</li>
 <li>an unfinished match, so that you can continue it later;</li>
-<li>for online play: your table name, your picture and age group, and the list of players you blocked.</li>
+<li>for online play: your table name, the game picture you chose, your age group, and the list of players you blocked.</li>
 </ul>
 <p>We cannot see this file. It is not copied to Android backup. It is deleted when you clear the game's storage or uninstall the game.</p>
 
@@ -62,7 +62,7 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 </ul>
 <p><strong>Public tables</strong> are also listed in the lobby with the host's table name, the type of table and the free seats, so that other players can join. A lobby entry is removed when the match starts, and in any case after 10 minutes.</p>
 <p><strong>Who can see it:</strong> the players at the same table see the table names, pictures and chat; the game on their phones also uses each seat's age group to decide which features can be used. The cards in your hand are sent only to you and to the phone that runs the table (the host).</p>
-<p><strong>How long:</strong> a table and everything in it (including chat) is deleted when the host closes it. Tables left behind by phones that lost their connection are deleted automatically after about 6 hours.</p>
+<p><strong>How long:</strong> a table and everything in it (including chat) is deleted when the host closes it. Tables left behind by phones that lost their connection are deleted automatically after 6 hours, as soon as any player goes online.</p>
 
 <h3>3.4 Chat</h3>
 <p>Players aged 18 or older can type short messages; a word filter removes rude words. Players aged 13 to 17 can send only ready-made quick messages. Chat is part of the table and is deleted with it. The game also keeps the last chat lines of the current table on your phone while you are at the table, so that you can report a player.</p>
@@ -70,6 +70,7 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <h3>3.5 Voice and video (Agora)</h3>
 <p>Voice and video are <strong>off until you turn them on</strong> with the speaker, microphone or camera buttons at a table. Android asks for your permission the first time you turn on the microphone or the camera. Players under 18 can use voice and video only at <strong>private tables</strong> with friends (joined with a table code), never at public tables.</p>
 <p>When you turn them on, your voice and/or camera picture are sent <strong>live</strong> through the real-time network of <strong>Agora</strong> to the other players at the same table who have voice turned on. <strong>We do not record or store any audio or video</strong>, and the game does not use any recording service. To run the service, Agora processes technical data such as your IP address, device type, operating system, network quality and how many minutes voice and video were used. See the <a href="https://www.agora.io/en/privacy-policy/">Agora Privacy Policy</a>.</p>
+<p>To join the call of a table, the game first gets a short-lived call key from our small key service, a program we run on <strong>Google Apps Script</strong> (Google). The game sends it your anonymous sign-in token and the table code; the service checks in our Firebase database that you sit at that table and answers with a key for that table only. It stores nothing about you except a counter of your key requests, kept for at most 10 minutes to stop abuse.</p>
 <p>You can turn the microphone, camera and speaker off at any time, and you can take the permissions back in your phone's settings (Settings &gt; Apps &gt; Court Piece &gt; Permissions).</p>
 
 <h3>3.6 Mute, block and report</h3>
@@ -83,7 +84,7 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <p>When you tap Share, the game hands a short message with the table code and a link to the game on Google Play to the app you choose (for example WhatsApp). What that app does with it is covered by its own privacy policy. We do not receive anything.</p>
 
 <h2>4. Leaderboards (Google Play Games, optional)</h2>
-<p>If you sign in to <strong>Google Play Games</strong>, Google gives the game your Play Games player ID, gamer name and picture, and the game sends your scores (matches won, Kot wins and your best winning streak) to the game's leaderboards. Depending on your Play Games settings, other players can see your gamer name and scores. Scores made before you sign in are kept on your phone until they can be sent. Play Games is run by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You do not need to sign in to play.</p>
+<p>If you sign in to <strong>Google Play Games</strong>, Google gives the game your Play Games player ID, gamer name and picture, and the game sends your scores (matches won, Kot wins and your best winning streak) to the game's leaderboards. Depending on your Play Games settings, other players can see your gamer name and scores. Scores made before you sign in are kept on your phone until they can be sent. Play Games is run by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. While you are signed in, Google Play Games also collects, on its own, some information about how its features are used in the game and technical diagnostics, to run and improve the service. You do not need to sign in to play.</p>
 
 <h2>5. Permissions</h2>
 <ul>
@@ -98,24 +99,25 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <h2>6. What we do not do</h2>
 <ul>
 <li>No advertising and no advertising ID.</li>
-<li>No analytics, no tracking of what you do in other apps, and no profiles about you.</li>
+<li>No analytics tools of our own (Google Play Games collects its own usage data if you sign in, see section 4), no tracking of what you do in other apps, and no profiles about you.</li>
 <li>No in-app purchases and no real money. The game is not gambling: points and scores have no value.</li>
 <li>No access to your location, contacts, photos or files.</li>
 <li>We do not sell your personal data and do not share it for advertising.</li>
 </ul>
 
 <h2>7. Who receives data</h2>
-<p>Only the services that make online play and leaderboards work: <strong>Google</strong> (Firebase and Google Play Games) and <strong>Agora</strong>, as described above, and the other players at your table (your table name, picture, chat and, if you turn them on, your voice and video). We do not give your data to anybody else, unless the law requires it.</p>
+<p>Only the services that make online play and leaderboards work: <strong>Google</strong> (Firebase, Google Apps Script for the call keys, and Google Play Games) and <strong>Agora</strong>, as described above, and the other players at your table (your table name, the game picture you chose, chat and, if you turn them on, your voice and video). We do not give your data to anybody else, unless the law requires it.</p>
 
 <h2>8. How long data is kept</h2>
 <table>
 <tr><th>Data</th><th>Where</th><th>How long</th></tr>
 <tr><td>Settings, statistics, unfinished match, table name, block list</td><td>Your phone</td><td>Until you clear the game's storage or uninstall it</td></tr>
-<tr><td>Table: seats, cards, moves, chat</td><td>Firebase (Singapore)</td><td>Until the table closes; at most about 6 hours</td></tr>
+<tr><td>Table: seats, cards, moves, chat</td><td>Firebase (Singapore)</td><td>Until the table closes; left-over tables are deleted after 6 hours, as soon as any player goes online</td></tr>
 <tr><td>Lobby entry of a public table</td><td>Firebase (Singapore)</td><td>Until the match starts; at most 10 minutes</td></tr>
 <tr><td>Anonymous account (random user ID)</td><td>Firebase (Google)</td><td>Until you delete your online data (section 9)</td></tr>
 <tr><td>Reports</td><td>Firebase (Singapore)</td><td>Only as long as needed to keep online play safe</td></tr>
 <tr><td>Voice and video</td><td>Agora network</td><td>Live only; never recorded by us</td></tr>
+<tr><td>Counter of call key requests (by user ID)</td><td>Google Apps Script</td><td>At most 10 minutes</td></tr>
 <tr><td>Leaderboard scores</td><td>Google Play Games</td><td>Under your Google Play Games settings</td></tr>
 </table>
 
@@ -128,7 +130,7 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <p>The game is not directed at children under 13. Online play is only for players aged 13 and over: the game asks for your age before online play and does not let players who choose "Under 13" go online. Players aged 13 to 17 have extra protection: quick messages only (no typed chat), no voice or video at public tables, and no camera challenges. If you believe that a child under 13 is playing online, please contact us and we will delete the data.</p>
 
 <h2>11. Security</h2>
-<p>Connections to Firebase and to Google Play Games are encrypted (HTTPS). Table data in Firebase is protected by access rules so that only signed-in players of the game can use it. Voice and video travel through Agora's network as described in the Agora Privacy Policy. No method of sending data over the internet is completely secure, but we work to protect it.</p>
+<p>Connections to Firebase, to our call key service and to Google Play Games are encrypted (HTTPS). The secret that signs the call keys is kept only in that service, never in the game. Table data in Firebase is protected by access rules so that only signed-in players of the game can use it. Voice and video travel through Agora's network as described in the Agora Privacy Policy, and are encrypted with a key that only the players at that table receive. No method of sending data over the internet is completely secure, but we work to protect it.</p>
 
 <h2>12. Changes to this policy</h2>
 <p>If the game starts to handle data in a different way, we will update this policy before that version is released and change the date at the top. The newest version is always available at this address.</p>
