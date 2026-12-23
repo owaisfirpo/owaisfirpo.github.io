@@ -16,7 +16,7 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 </head>
 <body>
 <h1>Privacy Policy - Court Piece: Double Deck</h1>
-<p>Developer: Owais Studios. App: Court Piece: Double Deck (Android, package <code>com.owaisstudios.courtpiece</code>). Effective date: 19 December 2026. Last updated: 20 December 2026.</p>
+<p>Developer: Owais Studios. App: Court Piece: Double Deck (Android, package <code>com.owaisstudios.courtpiece</code>). Effective date: 19 December 2026. Last updated: 24 December 2026.</p>
 
 <div class="summary">
 <p><strong>In short:</strong></p>
@@ -83,6 +83,10 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <h3>3.8 Sharing a table code</h3>
 <p>When you tap Share, the game hands a short message with the table code and a link to the game on Google Play to the app you choose (for example WhatsApp). What that app does with it is covered by its own privacy policy. We do not receive anything.</p>
 
+<h3>3.9 Is it the genuine game? (Google Play Integrity and Firebase App Check)</h3>
+<p>When the game connects to its online services (online play, or the shop and your coins), it asks <strong>Google Play</strong> on your phone to confirm that it is the genuine game, installed from Google Play. For this, Google processes the game's package name, version and signing certificate, whether you got the game from Google Play, and technical information about your device. The answer goes to <strong>Firebase App Check</strong> (Google), which gives the game a short-lived token. The token is valid for at most one day, is saved only on your phone and goes along with the game's online calls. This helps us keep fake copies and bots away from our servers.</p>
+<p>The token holds nothing about you, and we never use this check to identify or track you or your phone. See "Data safety" in the <a href="https://developer.android.com/google/play/integrity/terms">Play Integrity API terms</a> and <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
 <h2>4. Leaderboards (Google Play Games, optional)</h2>
 <p>If you sign in to <strong>Google Play Games</strong>, Google gives the game your Play Games player ID, gamer name and picture, and the game sends your scores (matches won, Kot wins and your best winning streak) to the game's leaderboards. Depending on your Play Games settings, other players can see your gamer name and scores. Scores made before you sign in are kept on your phone until they can be sent. Play Games is run by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. While you are signed in, Google Play Games also collects, on its own, some information about how its features are used in the game and technical diagnostics, to run and improve the service. You do not need to sign in to play.</p>
 
@@ -106,7 +110,7 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 </ul>
 
 <h2>7. Who receives data</h2>
-<p>Only the services that make online play and leaderboards work: <strong>Google</strong> (Firebase, Google Apps Script for the call keys, and Google Play Games) and <strong>Agora</strong>, as described above, and the other players at your table (your table name, the game picture you chose, chat and, if you turn them on, your voice and video). We do not give your data to anybody else, unless the law requires it.</p>
+<p>Only the services that make online play and leaderboards work: <strong>Google</strong> (Firebase, Google Play for the check that the game is genuine, Google Apps Script for the call keys, and Google Play Games) and <strong>Agora</strong>, as described above, and the other players at your table (your table name, the game picture you chose, chat and, if you turn them on, your voice and video). We do not give your data to anybody else, unless the law requires it.</p>
 
 <h2>8. How long data is kept</h2>
 <table>
@@ -118,6 +122,7 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <tr><td>Reports</td><td>Firebase (Singapore)</td><td>Only as long as needed to keep online play safe</td></tr>
 <tr><td>Voice and video</td><td>Agora network</td><td>Live only; never recorded by us</td></tr>
 <tr><td>Counter of call key requests (by user ID)</td><td>Google Apps Script</td><td>At most 10 minutes</td></tr>
+<tr><td>Token of the genuine-game check (nothing about you is in it)</td><td>Your phone</td><td>Valid for at most one day</td></tr>
 <tr><td>Leaderboard scores</td><td>Google Play Games</td><td>Under your Google Play Games settings</td></tr>
 </table>
 
@@ -130,7 +135,7 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <p>The game is not directed at children under 13. Online play is only for players aged 13 and over: the game asks for your age before online play and does not let players who choose "Under 13" go online. Players aged 13 to 17 have extra protection: quick messages only (no typed chat), no voice or video at public tables, and no camera challenges. If you believe that a child under 13 is playing online, please contact us and we will delete the data.</p>
 
 <h2>11. Security</h2>
-<p>Connections to Firebase, to our call key service and to Google Play Games are encrypted (HTTPS). The secret that signs the call keys is kept only in that service, never in the game. Table data in Firebase is protected by access rules so that only signed-in players of the game can use it. Voice and video travel through Agora's network as described in the Agora Privacy Policy, and are encrypted with a key that only the players at that table receive. No method of sending data over the internet is completely secure, but we work to protect it.</p>
+<p>Connections to Firebase, to our call key service and to Google Play Games are encrypted (HTTPS). The secret that signs the call keys is kept only in that service, never in the game. Table data in Firebase is protected by access rules so that only signed-in players of the game can use it. Google Play and Firebase App Check help us see that calls to our online services come from the genuine game (section 3.9). Voice and video travel through Agora's network as described in the Agora Privacy Policy, and are encrypted with a key that only the players at that table receive. No method of sending data over the internet is completely secure, but we work to protect it.</p>
 
 <h2>12. Changes to this policy</h2>
 <p>If the game starts to handle data in a different way, we will update this policy before that version is released and change the date at the top. The newest version is always available at this address.</p>
