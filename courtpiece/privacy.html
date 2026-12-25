@@ -16,15 +16,16 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 </head>
 <body>
 <h1>Privacy Policy - Court Piece: Double Deck</h1>
-<p>Developer: Owais Studios. App: Court Piece: Double Deck (Android, package <code>com.owaisstudios.courtpiece</code>). Effective date: 19 December 2026. Last updated: 24 December 2026.</p>
+<p>Developer: Owais Studios. App: Court Piece: Double Deck (Android, package <code>com.owaisstudios.courtpiece</code>). Effective date: 19 December 2026. Last updated: 25 December 2026.</p>
 
 <div class="summary">
 <p><strong>In short:</strong></p>
 <ul>
-<li>Playing against the computer works <strong>fully offline</strong>. Nothing about you leaves your phone.</li>
+<li>Playing against the computer works <strong>without the internet</strong>. The game sends nothing about you until you open online play, the shop or a daily reward, or use Google Play Games.</li>
 <li><strong>Online play is optional</strong> and only for players aged <strong>13 and over</strong>. It uses Google Firebase to run the tables and Agora for voice and video.</li>
 <li>Online you choose a <strong>table name</strong>, a picture from the game and your <strong>age group</strong>. We never ask for your real name, email address, phone number or contacts. Sign-in is anonymous.</li>
-<li>Table data (seats, cards, moves and chat) is <strong>deleted when the table closes</strong>. Tables left behind, for example when a phone loses its connection, are deleted automatically after 6 hours, as soon as any player goes online.</li>
+<li>Your <strong>coins</strong> are kept on our server under a random user ID. If you use Google Play Games, that ID is connected to your Play Games account, so that your coins come back on a new phone.</li>
+<li>Table data (seats, cards, moves and chat) is <strong>deleted when the table closes</strong>. Tables left behind, for example when a phone loses its connection, are deleted automatically after 6 hours, a few at a time, when players with a coin wallet start the game.</li>
 <li><strong>Voice and video stay off until you turn them on.</strong> They go live to the players at your table and are <strong>never recorded</strong> by us.</li>
 <li>Leaderboards are optional and use <strong>Google Play Games</strong> if you sign in.</li>
 <li><strong>No ads, no tracking, no in-app purchases and no location.</strong> We add no analytics of our own and never sell your data.</li>
@@ -35,14 +36,15 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <p>Court Piece: Double Deck is a card game (Court Piece, also called Rang) made by Owais Studios, a small independent game developer from Pakistan. This policy explains what happens to information when you play the game. "We" and "us" mean Owais Studios.</p>
 
 <h2>2. Playing against the computer (offline)</h2>
-<p>When you play against the computer, the game does not use the internet and sends nothing about you anywhere. To remember your game, it saves a small file in the game's private storage on your phone with:</p>
+<p>Playing against the computer does not need the internet or an account, and the game sends nothing about you anywhere. There is one exception: once you have a coin wallet (section 3.10), the game tells our coin server that you won a match, so that you get your coins. To remember your game, it saves small files in the game's private storage on your phone with:</p>
 <ul>
 <li>your settings (sound, music, vibration and the table rules you chose);</li>
 <li>your statistics (matches and deals played and won, Kots, Bavneys and winning streaks);</li>
 <li>an unfinished match, so that you can continue it later;</li>
+<li>a copy of your coin wallet (section 3.10), and wins that still have to be sent;</li>
 <li>for online play: your table name, the game picture you chose, your age group, and the list of players you blocked.</li>
 </ul>
-<p>We cannot see this file. It is not copied to Android backup. It is deleted when you clear the game's storage or uninstall the game.</p>
+<p>We cannot see these files. They are not copied to Android backup. They are deleted when you clear the game's storage or uninstall the game.</p>
 
 <h2>3. Online play (optional, ages 13 and over)</h2>
 
@@ -50,7 +52,8 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <p>The first time you open online play, you type a <strong>table name</strong> (2 to 12 letters and numbers; rude words are not accepted), pick one of the game's pictures, choose your <strong>age group</strong> (13 to 17, or 18 or older) and agree to the community rules in our <a href="terms.html">Terms of Service</a>. Players who choose "Under 13" cannot play online; they can still play against the computer. Please do not use your real full name as your table name.</p>
 
 <h3>3.2 Anonymous account (Google Firebase Authentication)</h3>
-<p>To keep tables fair and safe, the game creates an <strong>anonymous account</strong> for your phone the first time you go online. It is a random user ID with no email address, phone number or password. A sign-in token is kept on your phone. Google, which runs Firebase, processes technical data such as your IP address and basic device information to provide the service and keep it secure. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>To keep tables fair and safe, the game creates an <strong>anonymous account</strong> for your phone the first time you go online, open the shop or collect a daily reward. It is a random user ID with no email address, phone number or password. A sign-in token is kept on your phone. Google, which runs Firebase, processes technical data such as your IP address and basic device information to provide the service and keep it secure. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p><strong>If you use Google Play Games:</strong> when Google Play Games has signed you in, the game connects this account to your Play Games account. That way your coins and items come back when you install the game again or change your phone. For this, Google gives our Firebase project your Play Games player ID, gamer name and picture, and Firebase keeps them with the account. We use them only to recognise you as the same player. The other players at your table do not see them. You do not need Google Play Games to play: without it your coins are kept for this phone only.</p>
 
 <h3>3.3 Tables (Google Firebase Realtime Database)</h3>
 <p>While you sit at an online table, the game stores in our Firebase database (Google Cloud, Singapore region):</p>
@@ -58,11 +61,11 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <li>the table code and the rules of the table;</li>
 <li>for each seat: the anonymous user ID, table name, picture number and age group;</li>
 <li>the game itself: the cards dealt (each player receives only their own cards), trump, moves, scores and short "still here" signals;</li>
-<li>the chat messages sent at the table.</li>
+<li>the chat messages sent at the table, and the gifts sent there (section 3.10).</li>
 </ul>
-<p><strong>Public tables</strong> are also listed in the lobby with the host's table name, the type of table and the free seats, so that other players can join. A lobby entry is removed when the match starts, and in any case after 10 minutes.</p>
+<p><strong>Public tables</strong> are also listed in the lobby with the host's table name, the type of table and the free seats, so that other players can join. A lobby entry is removed when the match starts. An entry left behind by a phone that lost its connection is no longer shown after 2 minutes, and it is deleted when other players go online, once it is 10 minutes old.</p>
 <p><strong>Who can see it:</strong> the players at the same table see the table names, pictures and chat; the game on their phones also uses each seat's age group to decide which features can be used. The cards in your hand are sent only to you and to the phone that runs the table (the host).</p>
-<p><strong>How long:</strong> a table and everything in it (including chat) is deleted when the host closes it. Tables left behind by phones that lost their connection are deleted automatically after 6 hours, as soon as any player goes online.</p>
+<p><strong>How long:</strong> a table and everything in it (including chat) is deleted when the host closes it. Tables left behind by phones that lost their connection are deleted automatically after 6 hours, a few at a time, when players with a coin wallet start the game. Our coin server (section 3.10) does this: it uses only the times in such a table, to see that nobody plays there any more.</p>
 
 <h3>3.4 Chat</h3>
 <p>Players aged 18 or older can type short messages; a word filter removes rude words. Players aged 13 to 17 can send only ready-made quick messages. Chat is part of the table and is deleted with it. The game also keeps the last chat lines of the current table on your phone while you are at the table, so that you can report a player.</p>
@@ -87,12 +90,25 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <p>When the game connects to its online services (online play, or the shop and your coins), it asks <strong>Google Play</strong> on your phone to confirm that it is the genuine game, installed from Google Play. For this, Google processes the game's package name, version and signing certificate, whether you got the game from Google Play, and technical information about your device. The answer goes to <strong>Firebase App Check</strong> (Google), which gives the game a short-lived token. The token is valid for at most one day, is saved only on your phone and goes along with the game's online calls. This helps us keep fake copies and bots away from our servers.</p>
 <p>The token holds nothing about you, and we never use this check to identify or track you or your phone. See "Data safety" in the <a href="https://developer.android.com/google/play/integrity/terms">Play Integrity API terms</a> and <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
+<h3>3.10 Coins, shop, gifts and your private lounge</h3>
+<p>The game has a coin wallet. You get coins as a welcome gift, as a daily reward and for matches you win, and you use them in the shop for looks (cards, frames, tables, lounges and dealers), for small gifts to other players and for a private lounge. Coins cannot be bought and have no real value.</p>
+<p>The wallet is kept in our Firebase database (Google Cloud, Singapore region) under your random user ID. Other players cannot read it, and only our coin server, a small program we run on <strong>Google Apps Script</strong> (Google), can change it. The wallet holds:</p>
+<ul>
+<li>your coins, and the items, titles and levels you got with them;</li>
+<li>the day of your last daily reward, and how many coins you got for wins that day;</li>
+<li>how many gifts of each kind you received, the times of your newest gifts, and the user IDs of the players who sent them;</li>
+<li>your private lounge, if you have one: its code and its looks;</li>
+<li>your age group, if you have chosen one, because gifts are only for players aged 18 or older.</li>
+</ul>
+<p>When the game talks to the coin server, it sends your anonymous sign-in token, your age group and what you want to do, for example collect the daily reward or buy an item. The coin server also counts your calls for at most 10 minutes, to stop abuse.</p>
+<p><strong>Who can see it:</strong> the other players at your table see the gifts that are sent there, and the looks of your private lounge when you play in it. Your coins and your items are shown only to you.</p>
+
 <h2>4. Leaderboards (Google Play Games, optional)</h2>
-<p>If you sign in to <strong>Google Play Games</strong>, Google gives the game your Play Games player ID, gamer name and picture, and the game sends your scores (matches won, Kot wins and your best winning streak) to the game's leaderboards. Depending on your Play Games settings, other players can see your gamer name and scores. Scores made before you sign in are kept on your phone until they can be sent. Play Games is run by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. While you are signed in, Google Play Games also collects, on its own, some information about how its features are used in the game and technical diagnostics, to run and improve the service. You do not need to sign in to play.</p>
+<p>If you sign in to <strong>Google Play Games</strong>, Google gives the game your Play Games player ID, gamer name and picture, and the game sends your scores (matches won, Kot wins and your best winning streak) to the game's leaderboards. Depending on your Play Games settings, other players can see your gamer name and scores. Scores made before you sign in are kept on your phone until they can be sent. Play Games is run by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. While you are signed in, Google Play Games also collects, on its own, some information about how its features are used in the game and technical diagnostics, to run and improve the service. Section 3.2 explains how Play Games keeps your coins safe. You do not need to sign in to play.</p>
 
 <h2>5. Permissions</h2>
 <ul>
-<li><strong>Internet and network state</strong> (INTERNET, ACCESS_NETWORK_STATE): online play, voice and video, and leaderboards. Playing against the computer needs no internet.</li>
+<li><strong>Internet and network state</strong> (INTERNET, ACCESS_NETWORK_STATE): online play, voice and video, the shop and your coins, and leaderboards. Playing against the computer needs no internet.</li>
 <li><strong>Microphone</strong> (RECORD_AUDIO): only when you turn on your microphone at an online table.</li>
 <li><strong>Camera</strong> (CAMERA): only when you turn on your camera at an online table.</li>
 <li><strong>Audio settings</strong> (MODIFY_AUDIO_SETTINGS) and <strong>nearby devices</strong> (BLUETOOTH_CONNECT, asked after you turn on the microphone): to play voice through the speaker, the earpiece or a Bluetooth headset.</li>
@@ -104,38 +120,39 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; } th, td { bo
 <ul>
 <li>No advertising and no advertising ID.</li>
 <li>No analytics tools of our own (Google Play Games collects its own usage data if you sign in, see section 4), no tracking of what you do in other apps, and no profiles about you.</li>
-<li>No in-app purchases and no real money. The game is not gambling: points and scores have no value.</li>
+<li>No in-app purchases and no real money. The game is not gambling: coins, points and scores have no real value and cannot be exchanged for money.</li>
 <li>No access to your location, contacts, photos or files.</li>
 <li>We do not sell your personal data and do not share it for advertising.</li>
 </ul>
 
 <h2>7. Who receives data</h2>
-<p>Only the services that make online play and leaderboards work: <strong>Google</strong> (Firebase, Google Play for the check that the game is genuine, Google Apps Script for the call keys, and Google Play Games) and <strong>Agora</strong>, as described above, and the other players at your table (your table name, the game picture you chose, chat and, if you turn them on, your voice and video). We do not give your data to anybody else, unless the law requires it.</p>
+<p>Only the services that make online play, the coin wallet and leaderboards work: <strong>Google</strong> (Firebase, Google Play for the check that the game is genuine, Google Apps Script for the call keys and the coin server, and Google Play Games) and <strong>Agora</strong>, as described above, and the other players at your table (your table name, the game picture you chose, chat, gifts and, if you turn them on, your voice and video). We do not give your data to anybody else, unless the law requires it.</p>
 
 <h2>8. How long data is kept</h2>
 <table>
 <tr><th>Data</th><th>Where</th><th>How long</th></tr>
-<tr><td>Settings, statistics, unfinished match, table name, block list</td><td>Your phone</td><td>Until you clear the game's storage or uninstall it</td></tr>
-<tr><td>Table: seats, cards, moves, chat</td><td>Firebase (Singapore)</td><td>Until the table closes; left-over tables are deleted after 6 hours, as soon as any player goes online</td></tr>
-<tr><td>Lobby entry of a public table</td><td>Firebase (Singapore)</td><td>Until the match starts; at most 10 minutes</td></tr>
-<tr><td>Anonymous account (random user ID)</td><td>Firebase (Google)</td><td>Until you delete your online data (section 9)</td></tr>
+<tr><td>Settings, statistics, unfinished match, table name, block list, copy of the coin wallet</td><td>Your phone</td><td>Until you clear the game's storage or uninstall it</td></tr>
+<tr><td>Table: seats, cards, moves, chat</td><td>Firebase (Singapore)</td><td>Until the table closes; left-over tables are deleted after 6 hours, a few at a time, when players with a coin wallet start the game</td></tr>
+<tr><td>Lobby entry of a public table</td><td>Firebase (Singapore)</td><td>Until the match starts; left-over entries are deleted after 10 minutes, when other players go online</td></tr>
+<tr><td>Anonymous account (random user ID) and, if you use Google Play Games, its connection to your Play Games account (player ID, gamer name, picture)</td><td>Firebase (Google)</td><td>Until you delete your online data (section 9)</td></tr>
+<tr><td>Coin wallet (coins, items, gifts, private lounge, age group)</td><td>Firebase (Singapore)</td><td>Until you delete your online data (section 9). Then only a mark with the random user ID and the time stays, so that a deleted wallet cannot be opened again</td></tr>
 <tr><td>Reports</td><td>Firebase (Singapore)</td><td>Only as long as needed to keep online play safe</td></tr>
 <tr><td>Voice and video</td><td>Agora network</td><td>Live only; never recorded by us</td></tr>
-<tr><td>Counter of call key requests (by user ID)</td><td>Google Apps Script</td><td>At most 10 minutes</td></tr>
+<tr><td>Counters of call key requests and coin server calls (by user ID)</td><td>Google Apps Script</td><td>At most 10 minutes</td></tr>
 <tr><td>Token of the genuine-game check (nothing about you is in it)</td><td>Your phone</td><td>Valid for at most one day</td></tr>
 <tr><td>Leaderboard scores</td><td>Google Play Games</td><td>Under your Google Play Games settings</td></tr>
 </table>
 
 <h2>9. Deleting your data</h2>
-<p><strong>In the game:</strong> open Online play and tap <strong>Delete my online data</strong>. This deletes your anonymous account and any table you host, and removes your table name, age group and block list from your phone.</p>
-<p><strong>Without the game:</strong> if you uninstalled the game, your anonymous account can no longer be used from any phone and it holds no name, email address or phone number; your tables were already deleted automatically. You can still ask us to delete anything about you: see the <a href="delete-data.html">data deletion page</a>.</p>
+<p><strong>In the game:</strong> open Online play and tap <strong>Delete my online data</strong>. This deletes your anonymous account with its coin wallet (coins, items, gifts and private lounge) and its connection to Google Play Games, and any table you host. It also removes your table name, age group and block list from your phone. Deleted coins and items cannot be brought back.</p>
+<p><strong>Without the game:</strong> if you uninstalled the game, a table that you left behind is deleted automatically (section 3.3). Your anonymous account and its coin wallet stay on the server; they hold no email address or phone number. If the account is connected to Google Play Games, you get it back when you install the game again, and you can delete it there. If it is not connected, it can no longer be used from any phone. You can always ask us to delete everything about you: see the <a href="delete-data.html">data deletion page</a>.</p>
 <p><strong>Leaderboards:</strong> your Play Games data is managed by Google in the Play Games app or at <a href="https://myaccount.google.com/">myaccount.google.com</a>.</p>
 
 <h2>10. Children</h2>
-<p>The game is not directed at children under 13. Online play is only for players aged 13 and over: the game asks for your age before online play and does not let players who choose "Under 13" go online. Players aged 13 to 17 have extra protection: quick messages only (no typed chat), no voice or video at public tables, and no camera challenges. If you believe that a child under 13 is playing online, please contact us and we will delete the data.</p>
+<p>The game is not directed at children under 13. Online play is only for players aged 13 and over: the game asks for your age before online play and does not let players who choose "Under 13" go online. Players aged 13 to 17 have extra protection: quick messages only (no typed chat), no gifts, no voice or video at public tables, and no camera challenges. If you believe that a child under 13 is playing online, please contact us and we will delete the data.</p>
 
 <h2>11. Security</h2>
-<p>Connections to Firebase, to our call key service and to Google Play Games are encrypted (HTTPS). The secret that signs the call keys is kept only in that service, never in the game. Table data in Firebase is protected by access rules so that only signed-in players of the game can use it. Google Play and Firebase App Check help us see that calls to our online services come from the genuine game (section 3.9). Voice and video travel through Agora's network as described in the Agora Privacy Policy, and are encrypted with a key that only the players at that table receive. No method of sending data over the internet is completely secure, but we work to protect it.</p>
+<p>Connections to Firebase, to our call key service, to our coin server and to Google Play Games are encrypted (HTTPS). The secret that signs the call keys is kept only in that service, never in the game. Table data in Firebase is protected by access rules so that only signed-in players of the game can use it. Google Play and Firebase App Check help us see that calls to our online services come from the genuine game (section 3.9). Voice and video travel through Agora's network as described in the Agora Privacy Policy, and are encrypted with a key that only the players at that table receive. No method of sending data over the internet is completely secure, but we work to protect it.</p>
 
 <h2>12. Changes to this policy</h2>
 <p>If the game starts to handle data in a different way, we will update this policy before that version is released and change the date at the top. The newest version is always available at this address.</p>
